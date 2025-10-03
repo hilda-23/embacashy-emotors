@@ -1,0 +1,2260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Embacashy E-motors - Buy and Sell Quality Cars in Nairobi</title>
+    <meta name="description" content="Embacashy E-motors - Buy and sell quality cars in Nairobi. Toyota, Mercedes, Subaru, Range Rover. Mobile money payments accepted. Located in Lavington, James Gichuru Road.">
+    <meta name="keywords" content="cars Nairobi, buy cars Kenya, used cars, Toyota Harrier, Mercedes C200, car dealership Nairobi, Embacashy E-motors">
+    <meta property="og:title" content="Embacashy E-motors - Quality Cars in Nairobi">
+    <meta property="og:description" content="Your trusted partner for buying and selling quality cars in Lavington, James Gichuru Road.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1200&q=80">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* =========================
+           RESET & BASE STYLES
+        ========================= */
+        :root {
+            --primary: #e63946;
+            --secondary: #1d3557;
+            --accent: #457b9d;
+            --light: #f1faee;
+            --dark: #1d3557;
+            --gray: #8d99ae;
+            --success: #2a9d8f;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--dark);
+            margin-bottom: 1rem;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--primary);
+            margin: 10px auto 0;
+            border-radius: 2px;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 1.6rem;
+            background: var(--primary);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background: #c1121f;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+        }
+
+        .btn-secondary:hover {
+            background: #14213d;
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background: #128C7E;
+        }
+
+        .btn-success {
+            background: var(--success);
+        }
+
+        .btn-success:hover {
+            background: #21867a;
+        }
+
+        /* =========================
+           HEADER & NAVIGATION
+        ========================= */
+        header {
+            background: var(--dark);
+            color: #fff;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo h1 {
+            color: var(--light);
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        .nav-logo span {
+            color: var(--primary);
+        }
+
+        .nav-menu {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--primary);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .bar {
+            width: 25px;
+            height: 3px;
+            background: #fff;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* =========================
+           HERO SECTION
+        ========================= */
+        .hero {
+            background: linear-gradient(rgba(29, 53, 87, 0.8), rgba(29, 53, 87, 0.9)), url('https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+            color: #fff;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 2rem 0;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #fff;
+            text-align: left;
+        }
+
+        .hero h2::after {
+            margin: 10px 0 0;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: var(--light);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        /* =========================
+           FILTERS SECTION
+        ========================= */
+        .filters {
+            background: var(--light);
+            padding: 2rem 0;
+        }
+
+        .filter-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-group label {
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .filter-group select,
+        .filter-group input {
+            padding: 0.7rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        .search-box {
+            position: relative;
+            margin-top: 1rem;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.7rem 3rem 0.7rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        .search-box i {
+            position: absolute;
+            right: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray);
+        }
+
+        .filter-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        /* =========================
+           CARS SECTION
+        ========================= */
+        .cars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .car-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .car-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        .car-images {
+            position: relative;
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary);
+            cursor: pointer;
+        }
+
+        .car-info {
+            padding: 1.5rem;
+        }
+
+        .car-info h3 {
+            font-size: 1.4rem;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .car-info .price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .car-info .specs {
+            font-size: 0.9rem;
+            color: var(--gray);
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+
+        .car-actions {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-wishlist, .btn-compare, .btn-test-drive {
+            flex: 1;
+            min-width: 120px;
+            background: var(--secondary);
+            color: white;
+            border: none;
+            padding: 0.7rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .btn-wishlist:hover, .btn-compare:hover, .btn-test-drive:hover {
+            background: var(--accent);
+        }
+
+        .btn-wishlist.added {
+            background: var(--primary);
+        }
+
+        .compare-checkbox {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 20px;
+            height: 20px;
+            z-index: 2;
+        }
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+        .about {
+            background: var(--light);
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .feature {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .feature i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* =========================
+           TESTIMONIALS SECTION
+        ========================= */
+        .testimonials {
+            background: #fff;
+        }
+
+        .testimonial-carousel {
+            display: flex;
+            overflow-x: auto;
+            gap: 2rem;
+            padding: 1rem 0;
+            scrollbar-width: thin;
+        }
+
+        .testimonial {
+            min-width: 300px;
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .rating {
+            color: #ffc107;
+            margin-bottom: 1rem;
+        }
+
+        /* =========================
+           CONTACT SECTION
+        ========================= */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+
+        .contact-info {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .contact-info p {
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            margin-right: 10px;
+            color: var(--primary);
+            width: 20px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .location-map {
+            margin-top: 2rem;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* =========================
+           FINANCE CALCULATOR
+        ========================= */
+        .finance-calculator {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+
+        .calculator-inputs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .calculator-inputs label {
+            display: flex;
+            flex-direction: column;
+            font-weight: 600;
+        }
+
+        .calculator-results {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* =========================
+           COMPARISON TOOL
+        ========================= */
+        .comparison-tool {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            border: 2px solid var(--light);
+        }
+
+        .comparison-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .comparison-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* =========================
+           SERVICE BOOKING
+        ========================= */
+        .service-booking {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+        }
+
+        .service-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+        footer {
+            background: var(--dark);
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-links a {
+            color: #fff;
+            font-size: 1.2rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary);
+        }
+
+        /* =========================
+           MODALS
+        ========================= */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: #fff;
+            width: 90%;
+            max-width: 800px;
+            border-radius: 10px;
+            padding: 2rem;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray);
+            z-index: 2001;
+        }
+
+        .modal-close:hover {
+            color: var(--primary);
+        }
+
+        /* Lightbox Modal */
+        .lightbox-content {
+            width: 100%;
+            max-height: 70vh;
+            object-fit: contain;
+        }
+
+        .lightbox-caption {
+            text-align: center;
+            margin-top: 1rem;
+            font-style: italic;
+        }
+
+        /* =========================
+           CHAT WIDGET
+        ========================= */
+        .chat-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .chat-toggle:hover {
+            transform: scale(1.1);
+            background: #c1121f;
+        }
+
+        .chat-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: #ff4d4d;
+            color: white;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 0.8rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .chat-widget {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 350px;
+            height: 450px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+            display: none;
+            flex-direction: column;
+            z-index: 1000;
+            overflow: hidden;
+        }
+
+        .chat-widget.active {
+            display: flex;
+        }
+
+        .chat-header {
+            background: var(--dark);
+            color: #fff;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-header h3 {
+            margin: 0;
+            color: #fff;
+        }
+
+        .chat-close {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+        }
+
+        .chat-message {
+            padding: 0.8rem;
+            border-radius: 10px;
+            max-width: 80%;
+            word-wrap: break-word;
+        }
+
+        .chat-message.user {
+            background: var(--primary);
+            color: #fff;
+            align-self: flex-end;
+        }
+
+        .chat-message.bot {
+            background: #f1f1f1;
+            color: #333;
+            align-self: flex-start;
+        }
+
+        .chat-input {
+            display: flex;
+            padding: 1rem;
+            border-top: 1px solid #eee;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 0.8rem;
+            border: 1px solid #ddd;
+            border-radius: 5px 0 0 5px;
+            outline: none;
+        }
+
+        .chat-input button {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 0 1rem;
+            border-radius: 0 5px 5px 0;
+            cursor: pointer;
+        }
+
+        .chat-clear {
+            background: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            margin: 0.5rem;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.8rem;
+        }
+
+        /* =========================
+           DASHBOARD
+        ========================= */
+        .analytics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .analytics-card {
+            background: var(--light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .analytics-card h3 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--gray);
+        }
+
+        .analytics-card p {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 0;
+        }
+
+        .wishlist-details h3 {
+            margin-bottom: 1rem;
+        }
+
+        #wishlist-list {
+            list-style: none;
+            max-height: 200px;
+            overflow-y: auto;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 1rem;
+        }
+
+        #wishlist-list li {
+            padding: 0.5rem;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        #wishlist-list li:last-child {
+            border-bottom: none;
+        }
+
+        .remove-wishlist {
+            background: #ff4d4d;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            padding: 0.2rem 0.5rem;
+            cursor: pointer;
+            font-size: 0.8rem;
+        }
+
+        /* =========================
+           COOKIE BANNER
+        ========================= */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--dark);
+            color: #fff;
+            padding: 1rem;
+            z-index: 3000;
+            display: none;
+        }
+
+        .cookie-banner.active {
+            display: block;
+        }
+
+        .cookie-banner p {
+            margin-bottom: 1rem;
+        }
+
+        .cookie-banner .btn {
+            margin-right: 1rem;
+        }
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: var(--dark);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0,0,0,0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-toggle {
+                display: flex;
+            }
+
+            .nav-toggle.active .bar:nth-child(2) {
+                opacity: 0;
+            }
+
+            .nav-toggle.active .bar:nth-child(1) {
+                transform: translateY(8px) rotate(45deg);
+            }
+
+            .nav-toggle.active .bar:nth-child(3) {
+                transform: translateY(-8px) rotate(-45deg);
+            }
+
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+
+            .chat-widget {
+                width: 90%;
+                right: 5%;
+            }
+
+            .cars-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-container {
+                grid-template-columns: 1fr;
+            }
+
+            .car-actions {
+                flex-direction: column;
+            }
+        }
+
+        /* Page-specific styles for when showing individual pages */
+        .page {
+            display: none;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        /* Lazy loading */
+        img.lazy {
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        img.lazy.loaded {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent" class="cookie-banner">
+        <div class="container">
+            <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+            <button id="accept-cookies" class="btn">Accept</button>
+            <button id="decline-cookies" class="btn btn-secondary">Decline</button>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar container">
+            <div class="nav-logo">
+                <h1>Embacashy <span>E-motors</span></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#cars" class="nav-link" data-page="cars">Cars</a></li>
+                <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+                <li><a href="#dashboard" class="nav-link" id="dashboard-link">Dashboard</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Page -->
+    <section id="home" class="page active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Quality Cars at Great Prices</h2>
+                    <p>Your trusted partner for buying and selling quality cars in Lavington, James Gichuru Road. We offer seamless transactions via mobile money and provide leads for your car needs.</p>
+                    <div class="hero-buttons">
+                        <a href="#cars" class="btn btn-primary nav-link" data-page="cars">Browse Cars</a>
+                        <a href="#contact" class="btn btn-secondary nav-link" data-page="contact">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Cars Section -->
+        <section id="featured-cars">
+            <div class="container">
+                <h2>Featured Cars</h2>
+                <p>Check out our top selections. All cars come with clean papers and are ready to drive.</p>
+                
+                <!-- Filters -->
+                <div class="filters">
+                    <div class="filter-container">
+                        <div class="filter-group">
+                            <label for="price-range">Price Range</label>
+                            <select id="price-range">
+                                <option value="all">All Prices</option>
+                                <option value="0-500000">Under KES 500,000</option>
+                                <option value="500000-1000000">KES 500,000 - 1M</option>
+                                <option value="1000000-3000000">KES 1M - 3M</option>
+                                <option value="3000000-10000000">Over KES 3M</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="brand">Brand</label>
+                            <select id="brand">
+                                <option value="all">All Brands</option>
+                                <option value="toyota">Toyota</option>
+                                <option value="mercedes">Mercedes</option>
+                                <option value="subaru">Subaru</option>
+                                <option value="range rover">Range Rover</option>
+                                <option value="audi">Audi</option>
+                                <option value="nissan">Nissan</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="year">Year</label>
+                            <select id="year">
+                                <option value="all">All Years</option>
+                                <option value="2017">2017</option>
+                                <option value="2010">2010</option>
+                                <option value="2006">2006</option>
+                                <option value="2005">2005</option>
+                                <option value="2003">2003</option>
+                                <option value="2001">2001</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" id="car-search" placeholder="Search cars...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="filter-actions">
+                        <button id="apply-filters" class="btn btn-primary">Apply Filters</button>
+                        <button id="reset-filters" class="btn btn-secondary">Reset</button>
+                    </div>
+                </div>
+                
+                <div class="cars-grid" id="featured-cars-grid">
+                    <!-- Featured cars will be dynamically loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial">
+                        <div class="rating">★★★★★</div>
+                        <p>"Bought my Toyota Harrier from Embacashy. Smooth transaction and great service! Highly recommended."</p>
+                        <span>- John M., Nairobi</span>
+                    </div>
+                    <div class="testimonial">
+                        <div class="rating">★★★★★</div>
+                        <p>"Excellent customer service and transparent pricing. Got my Mercedes C200 at a great deal."</p>
+                        <span>- Sarah K., Lavington</span>
+                    </div>
+                    <div class="testimonial">
+                        <div class="rating">★★★★☆</div>
+                        <p>"Professional team helped me find the perfect family car. The financing options were flexible."</p>
+                        <span>- David W., Westlands</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Cars Page -->
+    <section id="cars" class="page">
+        <div class="container">
+            <h2>Our Car Collection</h2>
+            <p>Browse our full inventory of quality vehicles. Use the wishlist and comparison features to find your perfect car.</p>
+            
+            <!-- Comparison Tool -->
+            <div class="comparison-tool">
+                <h3>Compare Cars</h3>
+                <p>Select up to 3 cars to compare features and prices.</p>
+                <div class="comparison-cards" id="comparison-cards">
+                    <!-- Comparison cards will be added here -->
+                </div>
+                <button id="compare-selected" class="btn btn-primary" style="display: none;">Compare Selected Cars</button>
+            </div>
+            
+            <div class="cars-grid" id="all-cars">
+                <!-- All cars will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2>About Embacashy E-motors</h2>
+                    <p>We are your trusted partner for buying and selling high-quality cars in Kenya. Located in the heart of Lavington on James Gichuru Road, we specialize in providing seamless car transactions with flexible payment options including mobile money.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-car"></i>
+                            <h3>Buy & Sell Cars</h3>
+                            <p>We deal in both new and used cars, ensuring quality and value for our customers.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <h3>Mobile Money Payments</h3>
+                            <p>Convenient payment options including mobile money for easy transactions.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-search"></i>
+                            <h3>Lead Generation</h3>
+                            <p>We provide leads for car sales, connecting buyers with the right vehicles.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Finance Calculator -->
+                    <div class="finance-calculator">
+                        <h3>Finance Calculator</h3>
+                        <div class="calculator-inputs">
+                            <label>Car Price: KES <span id="car-price-display">1,520,000</span></label>
+                            <label>Deposit: <input type="range" id="deposit" min="0" max="50" value="20"> <span id="deposit-value">20%</span></label>
+                            <label>Loan Term: 
+                                <select id="loan-term">
+                                    <option value="12">12 Months</option>
+                                    <option value="24">24 Months</option>
+                                    <option value="36">36 Months</option>
+                                    <option value="48">48 Months</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="calculator-results">
+                            <p>Monthly Payment: <strong id="monthly-payment">KES 45,000</strong></p>
+                            <p>Total Interest: <strong id="total-interest">KES 120,000</strong></p>
+                        </div>
+                    </div>
+                    
+                    <p>Follow us on TikTok for the latest updates: <a href="https://www.tiktok.com/@embacashy35" target="_blank">@embacashy35</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Page -->
+    <section id="contact" class="page">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Get in touch for all your car buying and selling needs.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> <strong>Phone:</strong> 0743593116</p>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Lavington, James Gichuru Road</p>
+                    <p><i class="fas fa-money-check"></i> <strong>Payment Options:</strong> Mobile Money, Leads</p>
+                    <p><i class="fab fa-tiktok"></i> <strong>TikTok:</strong> <a href="https://www.tiktok.com/@embacashy35" target="_blank">@embacashy35</a></p>
+                    
+                    <div class="contact-buttons">
+                        <a href="https://wa.me/254743593116" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                        <a href="tel:0743593116" class="btn btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone Number" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+            
+            <!-- Service Booking -->
+            <div class="service-booking">
+                <h3>Book Car Service</h3>
+                <form class="service-form" id="service-form">
+                    <input type="text" placeholder="Car Model" required>
+                    <input type="text" placeholder="Registration Number" required>
+                    <select required>
+                        <option value="">Select Service Type</option>
+                        <option>Regular Service</option>
+                        <option>Major Service</option>
+                        <option>Brake Service</option>
+                        <option>Other</option>
+                    </select>
+                    <input type="date" placeholder="Preferred Date" required>
+                    <button type="submit" class="btn btn-success">Book Service</button>
+                </form>
+            </div>
+            
+            <!-- Google Maps -->
+            <div class="location-map">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.854315108743!2d36.77521431475388!3d-1.264299599078235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f173c5a5b5b5b%3A0x5b5b5b5b5b5b5b5b!2sJames%20Gichuru%20Rd%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1234567890"
+                    width="100%" height="300" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2023 Embacashy E-motors. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://www.tiktok.com/@embacashy35" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/254743593116" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="tel:0743593116"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-toggle">
+        <i class="fas fa-comments"></i>
+        <span class="chat-badge" id="chat-badge" style="display: none;">0</span>
+    </div>
+    
+    <div class="chat-widget">
+        <div class="chat-header">
+            <h3>Live Chat</h3>
+            <button class="chat-close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="chat-message bot">
+                Hello! Welcome to Embacashy E-motors. How can I help you today?
+            </div>
+        </div>
+        <button class="chat-clear" id="chat-clear">Clear Chat</button>
+        <div class="chat-input">
+            <input type="text" id="chat-input" placeholder="Type your message...">
+            <button id="chat-send"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-lightbox" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <img class="lightbox-content" id="lightbox-image">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Test Drive Modal -->
+    <div id="test-drive-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3>Book a Test Drive</h3>
+            <form id="test-drive-form">
+                <input type="hidden" id="test-drive-car">
+                <input type="text" placeholder="Full Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <input type="email" placeholder="Email">
+                <input type="date" placeholder="Preferred Date" required>
+                <input type="time" placeholder="Preferred Time" required>
+                <select required>
+                    <option value="">Select Time Slot</option>
+                    <option>Morning (9AM-12PM)</option>
+                    <option>Afternoon (1PM-5PM)</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Book Test Drive</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Comparison Modal -->
+    <div id="comparison-modal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3>Car Comparison</h3>
+            <div id="comparison-results">
+                <!-- Comparison results will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Modal -->
+    <div id="dashboard-modal" class="modal">
+        <div class="modal-content">
+            <div class="dashboard-header">
+                <h2>Analytics Dashboard</h2>
+                <button class="modal-close" id="dashboard-close">&times;</button>
+            </div>
+            <p>Private analytics for Embacashy E-motors. This section is for internal use only.</p>
+            
+            <div class="analytics-grid">
+                <div class="analytics-card">
+                    <h3>Total Website Views</h3>
+                    <p id="total-views">0</p>
+                </div>
+                <div class="analytics-card">
+                    <h3>Total Leads Generated</h3>
+                    <p id="total-leads">0</p>
+                </div>
+                <div class="analytics-card">
+                    <h3>Wishlist Items</h3>
+                    <p id="wishlist-count">0</p>
+                </div>
+                <div class="analytics-card">
+                    <h3>Test Drive Requests</h3>
+                    <p id="test-drive-count">0</p>
+                </div>
+            </div>
+            
+            <div class="wishlist-details">
+                <h3>Wishlist Details</h3>
+                <ul id="wishlist-list">
+                    <!-- Wishlist items will be populated here -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Enhanced car data with single images
+        const cars = [
+            {
+                id: 1,
+                name: "2010 Toyota Harrier",
+                price: 1520000,
+                priceDisplay: "KES 1,520,000 (slightly negotiable)",
+                specs: "2400cc | Petrol | Automatic | Leather interior | KCG Reg | Pearl",
+                features: "Ready papers, Heated leather seats, Alloy rims, DVD Android radio, New tyres",
+                images: ["Toyota Harrier.jpg"],
+                brand: "toyota",
+                year: 2010,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: true
+            },
+            {
+                id: 2,
+                name: "Mercedes Benz C200",
+                price: 1520000,
+                priceDisplay: "KES 1,520,000",
+                specs: "1800cc | Petrol | Automatic | 111,000 kms",
+                features: "Compressor engine, Mechanically sound, Clean papers, ready to drive",
+                images: ["Mercedenz Benz.jpg"],
+                brand: "mercedes",
+                year: 2010,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: true
+            },
+            {
+                id: 3,
+                name: "2010 Subaru Legacy",
+                price: 950000,
+                priceDisplay: "KES 950,000",
+                specs: "2500cc | Petrol | Automatic | Alloy wheels | Fog lights",
+                features: "Clean papers, Reliable drive, Comfortable sedan, Ready to roll",
+                images: ["Subaru Legacy.jpg"],
+                brand: "subaru",
+                year: 2010,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: true
+            },
+            {
+                id: 4,
+                name: "2017 Range Rover Velar",
+                price: 7500000,
+                priceDisplay: "KES 7,500,000",
+                specs: "2993cc | Diesel | Automatic | Full leather interior | 56,610 miles",
+                features: "Panoramic sunroof, Luxury SUV, Powerful & stylish drive, Ready to roll",
+                images: ["Range Rover Velar.jpg"],
+                brand: "range rover",
+                year: 2017,
+                fuelType: "diesel",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 5,
+                name: "2006 Audi A4",
+                price: 680000,
+                priceDisplay: "KES 680,000",
+                specs: "1980cc | Petrol | Automatic | Leather Interior | 202,000 kms",
+                features: "German engineering and comfort, Premium leather interior, Reliable and stylish sedan",
+                images: ["Audi A4.jpg"],
+                brand: "audi",
+                year: 2006,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 6,
+                name: "2005 Subaru Impreza",
+                price: 600000,
+                priceDisplay: "KES 600,000",
+                specs: "1500cc | Petrol | Automatic | 4WD | 240,000 kms",
+                features: "Trusted Subaru performance and reliability, 4WD stability for all road conditions",
+                images: ["Subaru Impreza .jpg"],
+                brand: "subaru",
+                year: 2005,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 7,
+                name: "2010 Nissan March",
+                price: 280000,
+                priceDisplay: "KES 280,000",
+                specs: "1300cc | Petrol | Automatic | Fabric Interior | 303,320 kms",
+                features: "Compact & budget-friendly hatchback, Reliable daily run-around",
+                images: ["Nissan March.jpg"],
+                brand: "nissan",
+                year: 2010,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 8,
+                name: "Toyota TownAce",
+                price: 730000,
+                priceDisplay: "KES 730,000",
+                specs: "2006 | Petrol | 1800cc | Automatic | Fabric interior | 5-seater",
+                features: "Spacious & versatile, Reliable workhorse, Clean papers",
+                images: ["Toyota Town Ace.jpg"],
+                brand: "toyota",
+                year: 2006,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 9,
+                name: "2003 Toyota Mark II",
+                price: 500000,
+                priceDisplay: "KES 500,000",
+                specs: "1980cc | Petrol | Automatic | Clean fabric interior | 229,000 kms",
+                features: "Timeless classic sedan, Smooth & reliable drive",
+                images: ["Toyota Mark II.jpg"],
+                brand: "toyota",
+                year: 2003,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            },
+            {
+                id: 10,
+                name: "2001 Toyota Prado J95",
+                price: 950000,
+                priceDisplay: "KES 950,000",
+                specs: "2700cc | Petrol | Automatic | Fabric interior | 7-seater | 317,000 kms",
+                features: "Rugged & reliable SUV, Spacious family/practical ride",
+                images: ["Toyota Prado J95.jpg"],
+                brand: "toyota",
+                year: 2001,
+                fuelType: "petrol",
+                transmission: "automatic",
+                featured: false
+            }
+        ];
+
+        // Initialize the website
+        document.addEventListener('DOMContentLoaded', function() {
+            // Navigation functionality
+            const navToggle = document.querySelector('.nav-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            
+            // Toggle mobile menu
+            navToggle.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                navToggle.classList.toggle('active');
+            });
+            
+            // Switch between pages
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.id === 'dashboard-link') {
+                        e.preventDefault();
+                        openDashboard();
+                        return;
+                    }
+                    
+                    // Handle hero buttons
+                    if (this.classList.contains('nav-link')) {
+                        e.preventDefault();
+                        const targetPage = this.getAttribute('data-page');
+                        
+                        // Update active nav link
+                        navLinks.forEach(l => l.classList.remove('active'));
+                        this.classList.add('active');
+                        
+                        // Show target page
+                        pages.forEach(page => {
+                            page.classList.remove('active');
+                            if (page.id === targetPage) {
+                                page.classList.add('active');
+                            }
+                        });
+                        
+                        // Close mobile menu if open
+                        if (navMenu.classList.contains('active')) {
+                            navMenu.classList.remove('active');
+                            navToggle.classList.remove('active');
+                        }
+                        
+                        // Scroll to top
+                        window.scrollTo(0, 0);
+                    }
+                });
+            });
+            
+            // Load cars
+            loadFeaturedCars();
+            loadAllCars();
+            
+            // Initialize wishlist
+            updateWishlist();
+            
+            // Initialize chat
+            initChat();
+            
+            // Initialize contact form
+            initContactForm();
+            
+            // Initialize analytics
+            initAnalytics();
+            
+            // Initialize finance calculator
+            initFinanceCalculator();
+            
+            // Initialize filters
+            initFilters();
+            
+            // Initialize modals
+            initModals();
+            
+            // Initialize cookie banner
+            initCookieBanner();
+        });
+        
+        // Load featured cars on home page
+        function loadFeaturedCars() {
+            const featuredGrid = document.querySelector('#featured-cars-grid');
+            const featuredCars = cars.filter(car => car.featured);
+            
+            featuredGrid.innerHTML = '';
+            
+            featuredCars.forEach(car => {
+                const isInWishlist = checkWishlist(car.id);
+                featuredGrid.innerHTML += createCarCard(car, isInWishlist, true);
+            });
+            
+            // Add event listeners
+            attachCarCardEventListeners('#featured-cars-grid');
+        }
+        
+        // Load all cars on cars page
+        function loadAllCars() {
+            const allCarsGrid = document.querySelector('#all-cars');
+            
+            allCarsGrid.innerHTML = '';
+            
+            cars.forEach(car => {
+                const isInWishlist = checkWishlist(car.id);
+                allCarsGrid.innerHTML += createCarCard(car, isInWishlist, false);
+            });
+            
+            // Add event listeners
+            attachCarCardEventListeners('#all-cars');
+        }
+        
+        // Create car card HTML
+        function createCarCard(car, isInWishlist, isFeatured) {
+            const mainImage = car.images[0];
+            
+            return `
+                <div class="car-card" data-car-id="${car.id}">
+                    <input type="checkbox" class="compare-checkbox" data-car-id="${car.id}" style="display: ${isFeatured ? 'none' : 'block'}">
+                    <div class="car-images">
+                        <img src="${mainImage}" alt="${car.name}" class="main-image" data-car="${car.id}">
+                    </div>
+                    <div class="car-info">
+                        <h3>${car.name}</h3>
+                        <p class="price">${car.priceDisplay}</p>
+                        <p class="specs">${car.specs}</p>
+                        ${!isFeatured ? `<p class="features">${car.features}</p>` : ''}
+                        <div class="car-actions">
+                            <button class="btn-wishlist ${isInWishlist ? 'added' : ''}" data-id="${car.id}">
+                                ${isInWishlist ? 'Remove from Wishlist' : 'Add to Wishlist'}
+                            </button>
+                            <button class="btn-test-drive" data-car="${car.id}">Test Drive</button>
+                            ${!isFeatured ? `<button class="btn-compare" data-car="${car.id}">Compare</button>` : ''}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // Attach event listeners to car cards
+        function attachCarCardEventListeners(containerSelector) {
+            const container = document.querySelector(containerSelector);
+            
+            // Wishlist buttons
+            container.querySelectorAll('.btn-wishlist').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    toggleWishlist(this.getAttribute('data-id'));
+                    this.classList.toggle('added');
+                    this.textContent = this.classList.contains('added') ? 
+                        'Remove from Wishlist' : 'Add to Wishlist';
+                });
+            });
+            
+            // Test drive buttons
+            container.querySelectorAll('.btn-test-drive').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    openTestDriveModal(this.getAttribute('data-car'));
+                });
+            });
+            
+            // Compare buttons
+            container.querySelectorAll('.btn-compare').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    toggleCompare(this.getAttribute('data-car'));
+                });
+            });
+            
+            // Main image click for lightbox
+            container.querySelectorAll('.main-image').forEach(img => {
+                img.addEventListener('click', function() {
+                    openLightbox(this.src, this.alt);
+                });
+            });
+        }
+        
+        // Wishlist functionality
+        function getWishlist() {
+            return JSON.parse(localStorage.getItem('embacashyWishlist')) || [];
+        }
+        
+        function saveWishlist(wishlist) {
+            localStorage.setItem('embacashyWishlist', JSON.stringify(wishlist));
+            updateWishlist();
+        }
+        
+        function checkWishlist(carId) {
+            const wishlist = getWishlist();
+            return wishlist.includes(parseInt(carId));
+        }
+        
+        function toggleWishlist(carId) {
+            const wishlist = getWishlist();
+            const id = parseInt(carId);
+            
+            if (wishlist.includes(id)) {
+                // Remove from wishlist
+                const index = wishlist.indexOf(id);
+                wishlist.splice(index, 1);
+            } else {
+                // Add to wishlist
+                wishlist.push(id);
+            }
+            
+            saveWishlist(wishlist);
+        }
+        
+        function updateWishlist() {
+            const wishlist = getWishlist();
+            const countElement = document.getElementById('wishlist-count');
+            const listElement = document.getElementById('wishlist-list');
+            
+            if (countElement) {
+                countElement.textContent = wishlist.length;
+            }
+            
+            if (listElement) {
+                listElement.innerHTML = '';
+                
+                if (wishlist.length === 0) {
+                    listElement.innerHTML = '<li>No cars in wishlist</li>';
+                } else {
+                    wishlist.forEach(carId => {
+                        const car = cars.find(c => c.id === carId);
+                        if (car) {
+                            const li = document.createElement('li');
+                            li.innerHTML = `
+                                ${car.name} - ${car.priceDisplay}
+                                <button class="remove-wishlist" data-id="${car.id}">Remove</button>
+                            `;
+                            listElement.appendChild(li);
+                        }
+                    });
+                    
+                    // Add event listeners to remove buttons
+                    document.querySelectorAll('.remove-wishlist').forEach(btn => {
+                        btn.addEventListener('click', function() {
+                            toggleWishlist(this.getAttribute('data-id'));
+                            updateWishlist();
+                            // Reload cars to update buttons
+                            loadFeaturedCars();
+                            loadAllCars();
+                        });
+                    });
+                }
+            }
+        }
+        
+        // Chat functionality
+        function initChat() {
+            const chatToggle = document.querySelector('.chat-toggle');
+            const chatWidget = document.querySelector('.chat-widget');
+            const chatClose = document.querySelector('.chat-close');
+            const chatSend = document.getElementById('chat-send');
+            const chatInput = document.getElementById('chat-input');
+            const chatMessages = document.getElementById('chat-messages');
+            const chatClear = document.getElementById('chat-clear');
+            const chatBadge = document.getElementById('chat-badge');
+            
+            let unreadMessages = 0;
+            let chatHistory = JSON.parse(localStorage.getItem('embacashyChat')) || [];
+            
+            // Load chat history
+            chatHistory.forEach(msg => {
+                addMessage(msg.sender, msg.text, false);
+            });
+            
+            // Toggle chat window
+            chatToggle.addEventListener('click', function() {
+                chatWidget.classList.toggle('active');
+                if (chatWidget.classList.contains('active')) {
+                    unreadMessages = 0;
+                    updateChatBadge();
+                }
+            });
+            
+            // Close chat
+            chatClose.addEventListener('click', function() {
+                chatWidget.classList.remove('active');
+            });
+            
+            // Send message
+            function sendMessage() {
+                const text = chatInput.value.trim();
+                if (text === '') return;
+                
+                addMessage('user', text);
+                chatInput.value = '';
+                
+                // Auto-reply after delay
+                setTimeout(() => {
+                    const replies = [
+                        "Thanks for reaching out to Embacashy E-motors! 🚗",
+                        "Our team will get back to you shortly.",
+                        "Would you like to book a test drive?",
+                        "We appreciate your interest in our cars!",
+                        "Feel free to call us at 0743593116 for immediate assistance."
+                    ];
+                    const reply = replies[Math.floor(Math.random() * replies.length)];
+                    addMessage('bot', reply);
+                    
+                    // Show badge if chat is closed
+                    if (!chatWidget.classList.contains('active')) {
+                        unreadMessages++;
+                        updateChatBadge();
+                    }
+                }, 1000);
+            }
+            
+            chatSend.addEventListener('click', sendMessage);
+            chatInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') sendMessage();
+            });
+            
+            // Clear chat
+            chatClear.addEventListener('click', function() {
+                chatMessages.innerHTML = '<div class="chat-message bot">Hello! Welcome to Embacashy E-motors. How can I help you today?</div>';
+                chatHistory = [];
+                localStorage.setItem('embacashyChat', JSON.stringify(chatHistory));
+            });
+            
+            // Add message to chat
+            function addMessage(sender, text, save = true) {
+                const messageDiv = document.createElement('div');
+                messageDiv.classList.add('chat-message', sender);
+                messageDiv.textContent = text;
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+                
+                // Save to history
+                if (save) {
+                    chatHistory.push({ sender, text });
+                    localStorage.setItem('embacashyChat', JSON.stringify(chatHistory));
+                }
+            }
+            
+            // Update chat badge
+            function updateChatBadge() {
+                if (unreadMessages > 0) {
+                    chatBadge.textContent = unreadMessages;
+                    chatBadge.style.display = 'flex';
+                } else {
+                    chatBadge.style.display = 'none';
+                }
+            }
+        }
+        
+        // Contact form functionality
+        function initContactForm() {
+            const contactForm = document.getElementById('contact-form');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // In a real application, you would send this data to a server
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+                
+                // Track lead
+                trackLead();
+            });
+            
+            // Service form
+            const serviceForm = document.getElementById('service-form');
+            serviceForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Service booking request received! We will contact you to confirm.');
+                serviceForm.reset();
+                trackLead();
+            });
+        }
+        
+        // Analytics functionality
+        function initAnalytics() {
+            // Track page views
+            let views = parseInt(localStorage.getItem('embacashyViews')) || 0;
+            views++;
+            localStorage.setItem('embacashyViews', views);
+            document.getElementById('total-views').textContent = views;
+            
+            // Track leads
+            let leads = parseInt(localStorage.getItem('embacashyLeads')) || 0;
+            document.getElementById('total-leads').textContent = leads;
+            
+            // Track test drives
+            let testDrives = parseInt(localStorage.getItem('embacashyTestDrives')) || 0;
+            document.getElementById('test-drive-count').textContent = testDrives;
+            
+            // Update wishlist count
+            updateWishlist();
+        }
+        
+        function trackLead() {
+            let leads = parseInt(localStorage.getItem('embacashyLeads')) || 0;
+            leads++;
+            localStorage.setItem('embacashyLeads', leads);
+            document.getElementById('total-leads').textContent = leads;
+        }
+        
+        function trackTestDrive() {
+            let testDrives = parseInt(localStorage.getItem('embacashyTestDrives')) || 0;
+            testDrives++;
+            localStorage.setItem('embacashyTestDrives', testDrives);
+            document.getElementById('test-drive-count').textContent = testDrives;
+        }
+        
+        // Finance Calculator
+        function initFinanceCalculator() {
+            const depositSlider = document.getElementById('deposit');
+            const depositValue = document.getElementById('deposit-value');
+            const loanTerm = document.getElementById('loan-term');
+            const monthlyPayment = document.getElementById('monthly-payment');
+            const totalInterest = document.getElementById('total-interest');
+            const carPriceDisplay = document.getElementById('car-price-display');
+            
+            // Set default car price
+            carPriceDisplay.textContent = '1,520,000';
+            
+            function calculateFinance() {
+                const carPrice = 1520000; // Default price for Toyota Harrier
+                const depositPercent = parseInt(depositSlider.value);
+                const depositAmount = carPrice * (depositPercent / 100);
+                const loanAmount = carPrice - depositAmount;
+                const termMonths = parseInt(loanTerm.value);
+                const interestRate = 0.12; // 12% annual interest
+                const monthlyRate = interestRate / 12;
+                
+                // Calculate monthly payment
+                const monthlyPaymentAmount = (loanAmount * monthlyRate) / (1 - Math.pow(1 + monthlyRate, -termMonths));
+                const totalPayment = monthlyPaymentAmount * termMonths;
+                const totalInterestAmount = totalPayment - loanAmount;
+                
+                // Update display
+                monthlyPayment.textContent = `KES ${Math.round(monthlyPaymentAmount).toLocaleString()}`;
+                totalInterest.textContent = `KES ${Math.round(totalInterestAmount).toLocaleString()}`;
+            }
+            
+            depositSlider.addEventListener('input', function() {
+                depositValue.textContent = `${this.value}%`;
+                calculateFinance();
+            });
+            
+            loanTerm.addEventListener('change', calculateFinance);
+            
+            // Initial calculation
+            calculateFinance();
+        }
+        
+        // Filters functionality
+        function initFilters() {
+            const applyFiltersBtn = document.getElementById('apply-filters');
+            const resetFiltersBtn = document.getElementById('reset-filters');
+            const searchInput = document.getElementById('car-search');
+            
+            applyFiltersBtn.addEventListener('click', filterCars);
+            resetFiltersBtn.addEventListener('click', resetFilters);
+            searchInput.addEventListener('input', filterCars);
+            
+            function filterCars() {
+                const priceRange = document.getElementById('price-range').value;
+                const brand = document.getElementById('brand').value;
+                const year = document.getElementById('year').value;
+                const searchTerm = searchInput.value.toLowerCase();
+                
+                const filteredCars = cars.filter(car => {
+                    // Price filter
+                    if (priceRange !== 'all') {
+                        const [min, max] = priceRange.split('-').map(Number);
+                        if (car.price < min || (max && car.price > max)) return false;
+                    }
+                    
+                    // Brand filter
+                    if (brand !== 'all' && car.brand !== brand) return false;
+                    
+                    // Year filter
+                    if (year !== 'all' && car.year !== parseInt(year)) return false;
+                    
+                    // Search filter
+                    if (searchTerm && !car.name.toLowerCase().includes(searchTerm) && 
+                        !car.features.toLowerCase().includes(searchTerm)) return false;
+                    
+                    return true;
+                });
+                
+                // Update featured cars grid
+                const featuredGrid = document.querySelector('#featured-cars-grid');
+                featuredGrid.innerHTML = '';
+                
+                const featuredFiltered = filteredCars.filter(car => car.featured);
+                featuredFiltered.forEach(car => {
+                    const isInWishlist = checkWishlist(car.id);
+                    featuredGrid.innerHTML += createCarCard(car, isInWishlist, true);
+                });
+                
+                // Update all cars grid
+                const allCarsGrid = document.querySelector('#all-cars');
+                allCarsGrid.innerHTML = '';
+                
+                filteredCars.forEach(car => {
+                    const isInWishlist = checkWishlist(car.id);
+                    allCarsGrid.innerHTML += createCarCard(car, isInWishlist, false);
+                });
+                
+                // Re-attach event listeners
+                attachCarCardEventListeners('#featured-cars-grid');
+                attachCarCardEventListeners('#all-cars');
+            }
+            
+            function resetFilters() {
+                document.getElementById('price-range').value = 'all';
+                document.getElementById('brand').value = 'all';
+                document.getElementById('year').value = 'all';
+                searchInput.value = '';
+                filterCars();
+            }
+        }
+        
+        // Modals functionality
+        function initModals() {
+            // Lightbox modal
+            const lightboxModal = document.getElementById('image-lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            // Test drive modal
+            const testDriveModal = document.getElementById('test-drive-modal');
+            const testDriveForm = document.getElementById('test-drive-form');
+            const testDriveCarInput = document.getElementById('test-drive-car');
+            
+            // Comparison modal
+            const comparisonModal = document.getElementById('comparison-modal');
+            
+            // Dashboard modal
+            const dashboardModal = document.getElementById('dashboard-modal');
+            const dashboardClose = document.getElementById('dashboard-close');
+            
+            // Close modals when clicking X
+            document.querySelectorAll('.modal-close').forEach(closeBtn => {
+                closeBtn.addEventListener('click', function() {
+                    this.closest('.modal').classList.remove('active');
+                });
+            });
+            
+            // Close modals when clicking outside
+            document.querySelectorAll('.modal').forEach(modal => {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === this) {
+                        this.classList.remove('active');
+                    }
+                });
+            });
+            
+            // Test drive form submission
+            testDriveForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Test drive booked successfully! We will contact you to confirm.');
+                testDriveModal.classList.remove('active');
+                testDriveForm.reset();
+                trackTestDrive();
+            });
+        }
+        
+        function openLightbox(imageSrc, caption) {
+            const lightboxModal = document.getElementById('image-lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+            
+            lightboxImage.src = imageSrc;
+            lightboxCaption.textContent = caption;
+            lightboxModal.classList.add('active');
+        }
+        
+        function openTestDriveModal(carId) {
+            const testDriveModal = document.getElementById('test-drive-modal');
+            const testDriveCarInput = document.getElementById('test-drive-car');
+            const car = cars.find(c => c.id == carId);
+            
+            testDriveCarInput.value = carId;
+            testDriveModal.classList.add('active');
+        }
+        
+        function toggleCompare(carId) {
+            const checkbox = document.querySelector(`.compare-checkbox[data-car-id="${carId}"]`);
+            checkbox.checked = !checkbox.checked;
+            updateComparisonTool();
+        }
+        
+        function updateComparisonTool() {
+            const selectedCars = Array.from(document.querySelectorAll('.compare-checkbox:checked'))
+                .map(cb => parseInt(cb.getAttribute('data-car-id')));
+            const compareBtn = document.getElementById('compare-selected');
+            const comparisonCards = document.getElementById('comparison-cards');
+            
+            if (selectedCars.length > 0) {
+                compareBtn.style.display = 'block';
+                compareBtn.textContent = `Compare ${selectedCars.length} Car${selectedCars.length > 1 ? 's' : ''}`;
+                
+                comparisonCards.innerHTML = '';
+                selectedCars.forEach(carId => {
+                    const car = cars.find(c => c.id === carId);
+                    comparisonCards.innerHTML += `
+                        <div class="comparison-card">
+                            <h4>${car.name}</h4>
+                            <p class="price">${car.priceDisplay}</p>
+                            <p>${car.specs}</p>
+                        </div>
+                    `;
+                });
+                
+                compareBtn.onclick = () => openComparisonModal(selectedCars);
+            } else {
+                compareBtn.style.display = 'none';
+                comparisonCards.innerHTML = '<p>Select cars to compare</p>';
+            }
+        }
+        
+        function openComparisonModal(carIds) {
+            const comparisonModal = document.getElementById('comparison-modal');
+            const comparisonResults = document.getElementById('comparison-results');
+            
+            const selectedCars = cars.filter(car => carIds.includes(car.id));
+            
+            let comparisonHTML = '<div class="comparison-table"><table><thead><tr><th>Feature</th>';
+            selectedCars.forEach(car => {
+                comparisonHTML += `<th>${car.name}</th>`;
+            });
+            comparisonHTML += '</tr></thead><tbody>';
+            
+            // Add comparison rows
+            const features = [
+                { name: 'Price', key: 'priceDisplay' },
+                { name: 'Specs', key: 'specs' },
+                { name: 'Year', key: 'year' },
+                { name: 'Brand', key: 'brand' },
+                { name: 'Fuel Type', key: 'fuelType' },
+                { name: 'Transmission', key: 'transmission' }
+            ];
+            
+            features.forEach(feature => {
+                comparisonHTML += `<tr><td>${feature.name}</td>`;
+                selectedCars.forEach(car => {
+                    comparisonHTML += `<td>${car[feature.key]}</td>`;
+                });
+                comparisonHTML += '</tr>';
+            });
+            
+            comparisonHTML += '</tbody></table></div>';
+            comparisonResults.innerHTML = comparisonHTML;
+            comparisonModal.classList.add('active');
+        }
+        
+        // Dashboard functionality
+        function openDashboard() {
+            document.getElementById('dashboard-modal').classList.add('active');
+            
+            // Update analytics
+            const views = parseInt(localStorage.getItem('embacashyViews')) || 0;
+            const leads = parseInt(localStorage.getItem('embacashyLeads')) || 0;
+            const testDrives = parseInt(localStorage.getItem('embacashyTestDrives')) || 0;
+            
+            document.getElementById('total-views').textContent = views;
+            document.getElementById('total-leads').textContent = leads;
+            document.getElementById('test-drive-count').textContent = testDrives;
+            
+            updateWishlist();
+        }
+        
+        // Cookie banner functionality
+        function initCookieBanner() {
+            const cookieBanner = document.getElementById('cookie-consent');
+            const acceptCookies = document.getElementById('accept-cookies');
+            const declineCookies = document.getElementById('decline-cookies');
+            
+            // Check if user has already made a choice
+            if (!localStorage.getItem('cookiesAccepted')) {
+                setTimeout(() => {
+                    cookieBanner.classList.add('active');
+                }, 2000);
+            }
+            
+            acceptCookies.addEventListener('click', function() {
+                localStorage.setItem('cookiesAccepted', 'true');
+                cookieBanner.classList.remove('active');
+            });
+            
+            declineCookies.addEventListener('click', function() {
+                localStorage.setItem('cookiesAccepted', 'false');
+                cookieBanner.classList.remove('active');
+            });
+        }
+    </script>
+
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CarDealer",
+      "name": "Embacashy E-motors",
+      "description": "Your trusted partner for buying and selling quality cars in Lavington, James Gichuru Road",
+      "telephone": "+254743593116",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "James Gichuru Road",
+        "addressLocality": "Lavington",
+        "addressRegion": "Nairobi",
+        "postalCode": "00100",
+        "addressCountry": "KE"
+      },
+      "openingHours": "Mo-Su 08:00-18:00",
+      "priceRange": "KES 280,000 - KES 7,500,000",
+      "url": "https://embacashy-emotors.com"
+    }
+    </script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</body>
+</html>
